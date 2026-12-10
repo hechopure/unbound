@@ -18,9 +18,9 @@ RUN chmod +x /entrypoint.sh && \
 
 USER unbound
 
-EXPOSE 5353/tcp 5353/udp
+EXPOSE 5335/tcp 5335/udp
 
 HEALTHCHECK --interval=30s --timeout=3s --start-period=5s --retries=3 \
-  CMD bash -c 'exec 3<>"/dev/tcp/127.0.0.1/5353"' || exit 1
+  CMD bash -c 'exec 3<>"/dev/tcp/127.0.0.1/5335"' || exit 1
 
 ENTRYPOINT ["/usr/bin/tini", "--", "/entrypoint.sh"]

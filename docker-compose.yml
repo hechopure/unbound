@@ -14,8 +14,8 @@ services:
     security_opt:
       - no-new-privileges:true
     ports:
-      - "5353:5353/tcp"
-      - "5353:5353/udp"
+      - "5335:5335/tcp"
+      - "5335:5335/udp"
     volumes:
       - unbound-data:/var/lib/unbound:rw
     restart: unless-stopped
